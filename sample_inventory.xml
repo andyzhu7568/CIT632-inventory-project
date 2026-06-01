@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<InventoryReport currency="USD" generated="2026-05-13">
+  <Items>
+    <Item>
+      <SKU>A001</SKU>
+      <Name>标准轴承</Name>
+      <Quantity>120</Quantity>
+      <UnitCost>8.50</UnitCost>
+    </Item>
+    <Item>
+      <SKU>A002</SKU>
+      <Name>密封圈套件</Name>
+      <Quantity>15</Quantity>
+      <UnitCost>$1,234.56</UnitCost>
+    </Item>
+    <Item>
+      <SKU>A003</SKU>
+      <Name>低压电缆</Name>
+      <Quantity> 8 </Quantity>
+      <UnitCost>€ 22,75</UnitCost>
+    </Item>
+    <Item>
+      <SKU>A004</SKU>
+      <Name>测试缺价</Name>
+      <Quantity>50</Quantity>
+      <UnitCost></UnitCost>
+    </Item>
+    <Item>
+      <SKU>A005</SKU>
+      <Name>测试缺量</Name>
+      <Quantity></Quantity>
+      <UnitCost>10</UnitCost>
+    </Item>
+    <Item>
+      <SKU>A006</SKU>
+      <Name>不可解析数量</Name>
+      <Quantity>N/A</Quantity>
+      <UnitCost>5.00</UnitCost>
+    </Item>
+    <Item>
+      <SKU>A007</SKU>
+      <Name>零库存</Name>
+      <Quantity>0</Quantity>
+      <UnitCost>100</UnitCost>
+    </Item>
+  </Items>
+</InventoryReport>
